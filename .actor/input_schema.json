@@ -1,0 +1,25 @@
+{
+    "title": "Website Contact & Info Scraper",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "startUrls": {
+            "title": "Website URLs",
+            "type": "array",
+            "description": "The websites you want to scrape for contact details.",
+            "editor": "requestListSources",
+            "prefill": [
+                { "url": "https://apify.com" }
+            ]
+        },
+        "maxRequestsPerCrawl": {
+            "title": "Max pages to scrape",
+            "type": "integer",
+            "description": "Safety limit on how many pages will be processed. Keep this low while testing to control cost.",
+            "default": 50,
+            "minimum": 1,
+            "unit": "pages"
+        }
+    },
+    "required": ["startUrls"]
+}

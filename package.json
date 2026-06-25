@@ -1,0 +1,19 @@
+{
+    "name": "website-contact-scraper",
+    "version": "0.0.1",
+    "type": "module",
+    "description": "Scrapes websites for emails, phone numbers, social media links, and page info.",
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "dependencies": {
+        "apify": "^3.2.6",
+        "crawlee": "^3.11.5"
+    },
+    "scripts": {
+        "start": "node src/main.js",
+        "test": "echo \"No tests yet\" && exit 0"
+    },
+    "author": "It's you!",
+    "license": "ISC"
+}

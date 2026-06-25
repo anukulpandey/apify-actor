@@ -1,0 +1,12 @@
+{
+    "actorSpecification": 1,
+    "name": "website-contact-scraper",
+    "title": "Website Contact & Info Scraper",
+    "description": "Extracts emails, phone numbers, social media links, and page info from any list of website URLs.",
+    "version": "0.1",
+    "meta": {
+        "templateId": "js-start"
+    },
+    "input": "./input_schema.json",
+    "dockerfile": "../Dockerfile"
+}
